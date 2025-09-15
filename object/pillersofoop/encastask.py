@@ -1,0 +1,1 @@
+#create a class Bank: attributes  account number,balance(should not be directly accesable)
